@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:51:09.401723Z",
+ "updated": "2026-12-07T03:27:43.089860Z",
  "account": "act_624147394033441",
  "ranges": {
   "today": [
@@ -7,23 +7,23 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 51.0,
-    "leads": 1.0,
+    "spend": 88.47,
+    "leads": 4.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755930022",
     "ad_name": "AD 3 \u2014 Tired Landlord",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 20.6,
-    "leads": 0.0,
-    "lead_type": ""
+    "spend": 32.45,
+    "leads": 1.0,
+    "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755940022",
     "ad_name": "AD 2 \u2014 Fixer Upper",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 0.1,
+    "spend": 0.35,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -31,7 +31,7 @@
     "ad_id": "120254137796080022",
     "ad_name": "AD 5 \u2014 Distressed Property",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 0.04,
+    "spend": 0.16,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -39,7 +39,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 1.26,
+    "spend": 2.32,
     "leads": 0.0,
     "lead_type": ""
    }
@@ -273,23 +273,23 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 304.34,
-    "leads": 8.0,
+    "spend": 341.81,
+    "leads": 11.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755930022",
     "ad_name": "AD 3 \u2014 Tired Landlord",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 188.73,
-    "leads": 0.0,
-    "lead_type": ""
+    "spend": 200.58,
+    "leads": 1.0,
+    "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755940022",
     "ad_name": "AD 2 \u2014 Fixer Upper",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 6.42,
+    "spend": 6.67,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -297,7 +297,7 @@
     "ad_id": "120254137796080022",
     "ad_name": "AD 5 \u2014 Distressed Property",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 12.53,
+    "spend": 12.65,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -305,7 +305,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 38.54,
+    "spend": 39.6,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
@@ -597,23 +597,23 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 1285.47,
-    "leads": 18.0,
+    "spend": 1322.94,
+    "leads": 21.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755930022",
     "ad_name": "AD 3 \u2014 Tired Landlord",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 224.49,
-    "leads": 0.0,
-    "lead_type": ""
+    "spend": 236.34,
+    "leads": 1.0,
+    "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755940022",
     "ad_name": "AD 2 \u2014 Fixer Upper",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 28.05,
+    "spend": 28.3,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -621,7 +621,7 @@
     "ad_id": "120254137796080022",
     "ad_name": "AD 5 \u2014 Distressed Property",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 68.18,
+    "spend": 68.3,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -685,7 +685,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "NOVEMBER GA CAMPAIGN",
-    "spend": 86.34,
+    "spend": 87.4,
     "leads": 2.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
