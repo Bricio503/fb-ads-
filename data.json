@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:36:15.401757Z",
+ "updated": "2026-12-10T06:50:33.046547Z",
  "account": "act_624147394033441",
  "ranges": {
   "today": [
@@ -7,15 +7,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 65.76,
-    "leads": 1.0,
-    "lead_type": "onsite_conversion.lead_grouped"
-   },
-   {
-    "ad_id": "120254137796080022",
-    "ad_name": "AD 5 \u2014 Distressed Property",
-    "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 0.01,
+    "spend": 3.47,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -23,7 +15,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 0.12,
+    "spend": 0.02,
     "leads": 0.0,
     "lead_type": ""
    }
@@ -33,15 +25,15 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 106.54,
-    "leads": 3.0,
+    "spend": 155.74,
+    "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755940022",
     "ad_name": "AD 2 \u2014 Fixer Upper",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 0.17,
+    "spend": 0.05,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -49,7 +41,7 @@
     "ad_id": "120254137796080022",
     "ad_name": "AD 5 \u2014 Distressed Property",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 0.18,
+    "spend": 0.05,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -57,7 +49,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 2.27,
+    "spend": 0.78,
     "leads": 0.0,
     "lead_type": ""
    }
@@ -67,15 +59,15 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 499.29,
-    "leads": 13.0,
+    "spend": 598.55,
+    "leads": 12.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755930022",
     "ad_name": "AD 3 \u2014 Tired Landlord",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 156.95,
+    "spend": 110.64,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -83,7 +75,7 @@
     "ad_id": "120254137755940022",
     "ad_name": "AD 2 \u2014 Fixer Upper",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 0.85,
+    "spend": 0.69,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -91,7 +83,7 @@
     "ad_id": "120254137796080022",
     "ad_name": "AD 5 \u2014 Distressed Property",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 16.2,
+    "spend": 7.61,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -99,7 +91,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 21.46,
+    "spend": 18.07,
     "leads": 0.0,
     "lead_type": ""
    }
@@ -109,16 +101,16 @@
     "ad_id": "120254134485570022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 602.46,
-    "leads": 7.0,
+    "spend": 514.89,
+    "leads": 6.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 607.28,
-    "leads": 15.0,
+    "spend": 740.99,
+    "leads": 16.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
@@ -133,7 +125,7 @@
     "ad_id": "120254137755940022",
     "ad_name": "AD 2 \u2014 Fixer Upper",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 19.41,
+    "spend": 19.46,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -141,7 +133,7 @@
     "ad_id": "120254137796080022",
     "ad_name": "AD 5 \u2014 Distressed Property",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 17.36,
+    "spend": 17.41,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -149,7 +141,7 @@
     "ad_id": "120254509113120022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 36.87,
+    "spend": 35.73,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -157,7 +149,7 @@
     "ad_id": "120254509113130022",
     "ad_name": "AD 1 \u2014 Sell Your House Fast",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 189.13,
+    "spend": 150.23,
     "leads": 2.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -165,7 +157,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 98.49,
+    "spend": 99.27,
     "leads": 2.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
@@ -175,16 +167,16 @@
     "ad_id": "120254134485570022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 2439.29,
-    "leads": 22.0,
+    "spend": 2309.71,
+    "leads": 21.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 666.34,
-    "leads": 15.0,
+    "spend": 821.93,
+    "leads": 16.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
@@ -199,7 +191,7 @@
     "ad_id": "120254137755940022",
     "ad_name": "AD 2 \u2014 Fixer Upper",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 19.41,
+    "spend": 19.46,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -207,7 +199,7 @@
     "ad_id": "120254137796080022",
     "ad_name": "AD 5 \u2014 Distressed Property",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 17.36,
+    "spend": 17.41,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -215,7 +207,7 @@
     "ad_id": "120254509113120022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 269.26,
+    "spend": 248.11,
     "leads": 6.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -223,7 +215,7 @@
     "ad_id": "120254509113130022",
     "ad_name": "AD 1 \u2014 Sell Your House Fast",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 598.12,
+    "spend": 568.14,
     "leads": 4.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -231,7 +223,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 98.49,
+    "spend": 99.27,
     "leads": 2.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
@@ -241,7 +233,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 627.93,
+    "spend": 721.41,
     "leads": 15.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -257,7 +249,7 @@
     "ad_id": "120254137755940022",
     "ad_name": "AD 2 \u2014 Fixer Upper",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 6.87,
+    "spend": 6.92,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -265,7 +257,7 @@
     "ad_id": "120254137796080022",
     "ad_name": "AD 5 \u2014 Distressed Property",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 16.62,
+    "spend": 16.66,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -273,7 +265,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 50.81,
+    "spend": 51.49,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
@@ -565,7 +557,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 1609.06,
+    "spend": 1702.54,
     "leads": 25.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -581,7 +573,7 @@
     "ad_id": "120254137755940022",
     "ad_name": "AD 2 \u2014 Fixer Upper",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 28.5,
+    "spend": 28.55,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -589,7 +581,7 @@
     "ad_id": "120254137796080022",
     "ad_name": "AD 5 \u2014 Distressed Property",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 72.27,
+    "spend": 72.31,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -653,7 +645,7 @@
     "ad_id": "120255533469380022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 98.61,
+    "spend": 99.29,
     "leads": 2.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
