@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:37:10.919129Z",
+ "updated": "2026-12-22T03:54:34.734867Z",
  "account": "act_624147394033441",
  "ranges": {
   "today": [
@@ -7,15 +7,15 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 42.05,
-    "leads": 0.0,
-    "lead_type": ""
+    "spend": 114.03,
+    "leads": 1.0,
+    "lead_type": "onsite_conversion.lead_grouped"
    },
    {
     "ad_id": "120255862832580022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 14.61,
+    "spend": 25.82,
     "leads": 0.0,
     "lead_type": ""
    }
@@ -33,7 +33,7 @@
     "ad_id": "120255862832580022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 39.03,
+    "spend": 39.04,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
@@ -67,7 +67,7 @@
     "ad_id": "120255862832580022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 86.41,
+    "spend": 86.42,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
@@ -125,7 +125,7 @@
     "ad_id": "120255862832580022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 86.41,
+    "spend": 86.42,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
@@ -207,7 +207,7 @@
     "ad_id": "120255862832580022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 86.41,
+    "spend": 86.42,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
@@ -217,8 +217,8 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 1879.11,
-    "leads": 34.0,
+    "spend": 1951.09,
+    "leads": 35.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
@@ -265,7 +265,7 @@
     "ad_id": "120255862832580022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 101.02,
+    "spend": 112.24,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
@@ -557,8 +557,8 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 2860.24,
-    "leads": 44.0,
+    "spend": 2932.22,
+    "leads": 45.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
    {
@@ -661,7 +661,7 @@
     "ad_id": "120255862832580022",
     "ad_name": "AD 1 \u2014 Mobile Home With Land",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 101.02,
+    "spend": 112.24,
     "leads": 1.0,
     "lead_type": "onsite_conversion.lead_grouped"
    }
