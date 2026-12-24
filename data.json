@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:57:15.250382Z",
+ "updated": "2026-12-24T00:18:46.321229Z",
  "account": "act_624147394033441",
  "ranges": {
   "today": [
@@ -7,7 +7,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 23.95,
+    "spend": 25.12,
     "leads": 0.0,
     "lead_type": ""
    }
@@ -17,7 +17,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 140.64,
+    "spend": 141.01,
     "leads": 0.0,
     "lead_type": ""
    },
@@ -35,7 +35,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 768.58,
+    "spend": 768.95,
     "leads": 9.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -69,7 +69,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 1545.85,
+    "spend": 1546.22,
     "leads": 21.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -127,7 +127,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 2161.52,
+    "spend": 2161.89,
     "leads": 36.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -201,7 +201,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 2132.0,
+    "spend": 2133.54,
     "leads": 35.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
@@ -541,7 +541,7 @@
     "ad_id": "120254137755920022",
     "ad_name": "AD 4 \u2014 Cash For Home",
     "campaign_name": "DECEMBER GA CAMPAIGN",
-    "spend": 3113.13,
+    "spend": 3114.67,
     "leads": 45.0,
     "lead_type": "onsite_conversion.lead_grouped"
    },
